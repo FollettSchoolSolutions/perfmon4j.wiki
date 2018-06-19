@@ -1,1 +1,1 @@
-[Home](https://github.com/FollettSchoolSolutions/perfmon4j/wiki)
+[Perfmon4j Wiki Home](https://github.com/FollettSchoolSolutions/perfmon4j/wiki)
