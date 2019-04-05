@@ -1,9 +1,8 @@
-# Thread Trace Configuration Samples
 A thread trace captures the code flow through monitors place throughout the system.  This will include any methods associated with classes and packages that were configured through instrumentation on the perfmon4j javaagent.
 
 Thread traces can be output to the TextAppender or a SQLAppender.
 
-## Basic Thread Trace
+# Basic Thread Trace
 
 This example will capture a thread trace for all webrequest coming into the server with a path of "http://MYSERVER/examples/servlets"
 
@@ -29,7 +28,7 @@ The output of this thread trace will look something like this (truncated example
 | +-10:57:36:509 org.apache.catalina.core.StandardEngineValve.invoke 
 +-10:57:36:509 WebRequest.examples.servlets 
 ```
-### Thread Trace Attributes
+## Thread Trace Attributes
 Depending on the code instrumentation present, and the path of execution thread trace output can be very verbose.  Also since thread traces are temporarily held in memory (until the completion of the code path) there is a limit on the total number of lines that will be captured. To get around these limitations there are two attributes that can be added to the thread trace to limit the size of the output.
 
 * __maxDepth__ - Will limit the call stack depth captured by the trace
@@ -48,7 +47,7 @@ Example with extended attributes:
   </threadTrace>
 </Perfmon4JConfig>
 ```
-### Thread Trace Triggers
+## Thread Trace Triggers
 Another option to limit the number of thread traces that are captured is to include a trigger in the configuration.  A trigger is a conditional element that when satisfied will consider the thread a candidate to be captured.
 
 There are 5 types of triggers.  The first 3 types are used to limit thread traces to code that is executed in response to an HTTP request:
