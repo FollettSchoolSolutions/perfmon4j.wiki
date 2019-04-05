@@ -17,7 +17,17 @@ This example will capture a thread trace for all webrequest coming into the serv
 ```
 The output of this thread trace will look something like this (truncated example):
 ```
-+-10:57:36:509 (25) WebRequest.examples.servlets | +-10:57:36:509 (15) org.apache.catalina.core.StandardEngineValve.invoke | | +-10:57:36:509 (5) org.apache.catalina.valves.ErrorReportValve.invoke | | | +-10:57:36:509 (0) org.apache.catalina.core.StandardHostValve.invoke | | | |   ... Output truncated ... | | | +-10:57:36:509 org.apache.catalina.connector.Request.getAttribute | | | +-10:57:36:509 (0) org.apache.catalina.valves.ErrorReportValve.report | | | +-10:57:36:509 org.apache.catalina.valves.ErrorReportValve.report | | +-10:57:36:509 org.apache.catalina.valves.ErrorReportValve.invoke | +-10:57:36:509 org.apache.catalina.core.StandardEngineValve.invoke +-10:57:36:509 WebRequest.examples.servlets 
++-10:57:36:509 (25) WebRequest.examples.servlets 
+| +-10:57:36:509 (15) org.apache.catalina.core.StandardEngineValve.invoke 
+| | +-10:57:36:509 (5) org.apache.catalina.valves.ErrorReportValve.invoke 
+| | | +-10:57:36:509 (0) org.apache.catalina.core.StandardHostValve.invoke 
+| | | |   ... Output truncated ... 
+| | | +-10:57:36:509 org.apache.catalina.connector.Request.getAttribute 
+| | | +-10:57:36:509 (0) org.apache.catalina.valves.ErrorReportValve.report 
+| | | +-10:57:36:509 org.apache.catalina.valves.ErrorReportValve.report 
+| | +-10:57:36:509 org.apache.catalina.valves.ErrorReportValve.invoke 
+| +-10:57:36:509 org.apache.catalina.core.StandardEngineValve.invoke 
++-10:57:36:509 WebRequest.examples.servlets 
 ```
 ### Thread Trace Attributes
 Depending on the code instrumentation present, and the path of execution thread trace output can be very verbose.  Also since thread traces are temporarily held in memory (until the completion of the code path) there is a limit on the total number of lines that will be captured. To get around these limitations there are two attributes that can be added to the thread trace to limit the size of the output.
