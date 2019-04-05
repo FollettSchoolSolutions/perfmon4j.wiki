@@ -68,7 +68,7 @@ The following example will only capture a thread trace when the incoming request
   <threadTrace monitorName="WebRequest.examples.servlets">
     <appender name='myappender'/>
     <Triggers>
-       <HTTPRequestTrigger name="firstname" value="Dave"/>
+       <HTTPRequestTrigger name="userName" value="Dave"/>
     </Triggers>
   </threadTrace>
 </Perfmon4JConfig>
