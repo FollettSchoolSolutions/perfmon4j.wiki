@@ -10,7 +10,6 @@ This database has been tested on Microsoft SQL Server, however every effort has 
 ## To Update an Existing Database
 * Run the perfmon4j-dbupgrader.jar executable jar using the specified command line.
 
-java -jar .\lib\perfmon4j-dbupgrader.jar   driverJarFile=.\lib\sqljdbc4.jar  dri
-verClass=com.microsoft.sqlserver.jdbc.SQLServerDriver  jdbcURL=jdbc:sqlserver://
-localhost;DatabaseName=perfmon4j userName=perfmon4j  password=mypassword
-
+```
+java -jar perfmon4j-dbupgrader.jar driverJarFile=.\lib\sqljdbc4.jar driverClass=com.microsoft.sqlserver.jdbc.SQLServerDriver jdbcURL=jdbc:sqlserver://localhost;DatabaseName=perfmon4j userName=perfmon4j password=mypassword
+```
