@@ -4,7 +4,7 @@ This database has been tested on Microsoft SQL Server, however every effort has 
 
 ## To Create a Database 
 
-* Create an empty database with a user that has create/update/delete schema access.
+* Create an empty database and a user that has create/update/delete schema access.
 * Continue to the update steps
 
 ## To Update an Existing Database
