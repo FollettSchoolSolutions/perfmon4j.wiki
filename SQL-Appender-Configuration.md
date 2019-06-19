@@ -46,6 +46,7 @@ Common to both JDBCSQLAppender and PooledSQLAppender
 | driverPath| Fully qualified path indicating the location of a jar file containing the JDBC Driver | No** | Example:c:\jdbcdriver\mssql-jdbc-7.2.1.jre8.jar |
 | driverClass | The classname of the JDBCDriver | Yes | Examples: com.microsoft.sqlserver.jdbc.SQLServerDriver |
 | jdbcURL | The full JDBC connection string as defined by the specified JDBC Driver | Yes | Examples: jdbc:sqlserver://localhost;DatabaseName=perfmon4j |
+| dbSchema| The database schema name | No | Only required if the database connection requires explicit schema name |
 | userName | The user name for the database connection | Yes | |
 | password | The password for the database connection | Yes | |
 
