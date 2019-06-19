@@ -18,5 +18,8 @@ Perfmon4j should not be confused with a profiler. While profilers are typically 
 * Arbitrary timings based on method parameters
 * Perfmon4j is an API designed to integrate performance monitoring and logging into your enterprise application. It is intended to be deployed in production environment to monitor detailed system metrics and usage pattern.
 
+## Configuration
+* [Appender Configuration](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Appender-Configuration)
+
 ## How to guides
 * [How to Deploy Perfmon4j Datasource](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/How-to-Deploy-Perfmon4j-Datasource)
