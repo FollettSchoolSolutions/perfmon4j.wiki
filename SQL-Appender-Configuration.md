@@ -37,6 +37,10 @@ Common to both JDBCSQLAppender and PooledSQLAppender
 | Attribute  | Description | Required | Notes
 | --- | --- | --- | --- |
 | systemNameBody| If provided this will be the system name that associated with all observations of data written to the database.  If not provided a system name will be generated using the computer name and a Hash Code generated using the current working directory of the running application.  If provided this value should be unique and indicate a single running process. | No | Example of a default body: mysystemname_958164 |
+| systemNamePrefix| A prefix that will be prepended to the system name body | No | Example: "payment:" |
+| systemNameSuffix| A suffix that will be appended to the system name body | No | Example: ":mysuffix" |
+| excludeCWDHashFromSystemName | If true the default systemNameBody will not contain the hash for the current working directory | No | default = false|
+
 | groups | This element allows you to group multiple systems together for reporting purposes.  For example if you wanted to group all of your production systems and also group your payment systems together you might specify a value of "production, payment" | No | Examples: "production, payment" OR "test, payment" |
 
 ## Common Attributes - JDBCSQLAppender
