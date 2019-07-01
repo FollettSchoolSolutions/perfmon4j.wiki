@@ -40,7 +40,7 @@ Common to both JDBCSQLAppender and PooledSQLAppender
 | systemNamePrefix| A prefix that will be prepended to the system name body | No | Example: "payment:" |
 | systemNameSuffix| A suffix that will be appended to the system name body | No | Example: ":mysuffix" |
 | excludeCWDHashFromSystemName | If true the default systemNameBody will not contain the hash for the current working directory | No | default = false|
-| groups | (Introduced in Version 1.3.4) This element allows you to group multiple systems together for reporting purposes.  For example if you wanted to group all of your production systems and also group your payment systems together you might specify a value of "production, payment" | No | Examples: "production, payment" OR "test, payment"|
+| groups | **(Introduced in Version 1.3.4)** This element allows you to group multiple systems together for reporting purposes.  For example if you wanted to group all of your production systems and also group your payment systems together you might specify a value of "production, payment" | No | Examples: "production, payment" OR "test, payment"|
 
 ## Common Attributes - JDBCSQLAppender
 
