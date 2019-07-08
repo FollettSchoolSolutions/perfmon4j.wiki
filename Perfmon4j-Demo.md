@@ -42,25 +42,10 @@ After this step we have installed the perfmon4j agent, however it is not yet "do
 1. If tomcat is running shutdown with [CTRL-C]
 2. In a command window execute "export CATALINA_OPTS=-javaagent:./bin/perfmon4j.jar=-eVALVE,-f./conf/perfmonconfig.xml"
 3. In a text editor create a file "~/tomcat/conf/perfmonconfig.xml" with the following contents:
-
-
-
-* Download Perfmon4j Binary
-* Install Perfmon4j Agent
-
-2. Enable the servlet valve
-* Demonstrate the perfmon4j valve
-
-3. Add a WebRequest Monitor
-* Introduce Perfmon4j appenders
-
-4. Add a code monitor
-* Monitor a method
-* Monitor a class
-* Monitor a package
-
-5. Introduce the InfluxDbAppender
-
-6. Introduce the Perfmon4j Agent API
-
-8. 
+```XML
+<Perfmon4JConfig enabled='true'>
+	<boot>
+		<servletValve outputRequestAndDuration='true' />
+	</boot>
+</Perfmon4JConfig>
+```
