@@ -20,6 +20,6 @@ Perfmon4j should not be confused with a profiler. While profilers are typically 
 
 ## Configuration
 * [Appender Configuration](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Appender-Configuration)
-
+* [Configuration Examples](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Perfmon4j-Configuration-Examples)
 ## How to guides
 * [How to Deploy Perfmon4j Datasource](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/How-to-Deploy-Perfmon4j-Datasource)
