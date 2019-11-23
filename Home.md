@@ -23,3 +23,4 @@ Perfmon4j should not be confused with a profiler. While profilers are typically 
 * [Configuration Examples](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Perfmon4j-Configuration-Examples)
 ## How to guides
 * [How to Deploy Perfmon4j Datasource](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/How-to-Deploy-Perfmon4j-Datasource)
+* [How to monitor individual methods within the JDBC driver with -eSQL](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/How-to-Monitor-individual-methods-within-the-JDBC-driver)
