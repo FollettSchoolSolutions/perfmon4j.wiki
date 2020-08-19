@@ -16,15 +16,11 @@ Example configuration:
 ## Common Attributes
 | Attribute  | Description | Required | Notes
 | --- | --- | --- | --- |
-| customerID  | The url of the InfluxDb server including protocol. domain and port | Yes | Example: http://172.28.2.112:8086 |
-| groups* | Stored as a key attribute pair with associated with each data element | No | The group specified will be recorded as a key value pair along with each measurement (i.e "group=my group name") |
-| database | The Influx database name | Yes | |
-| retentionPolicy| The Influx data retention policy | No | |
-| connectTimeoutMillis | The connection timeout used on the post request | No| Default value: 2500 |
-| userName | The InfluxDb user account  | _**Yes_ |  |
-| password | The InfluxDb user account password  | _**Yes_ |  |
+| customerID  | The workspace ID of the Log Analytics Workspace | Yes | |
+| sharedKey | See this [Microsoft Page](https://docs.microsoft.com/en-us/rest/api/loganalytics/workspace%20shared%20keys/getsharedkeys) for information on how to retrieve a shared key using OAuth2 | Yes | | 
+| azureResourceID | An azure resource identifier to be associated with each log event | No |This could be an azure Identifier associated with the Virtual Machine or Container hosting the JVM 
+| groups* | Stored as a key attribute pair with associated with each data element | No | |
 
-\* Influx Appender only supports a single group value. If multiple groups are specified (comma separated) only the first group is used.
+\* The LogAnalyticsAppender only supports a single group value. If multiple groups are specified (comma separated) only the first group is used.
 
-\** Only required if your InfluxDb is account/password protected_
 	
