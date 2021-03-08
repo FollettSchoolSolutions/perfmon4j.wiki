@@ -16,10 +16,9 @@ There are 2 artifacts created in the perfmon4j-dbupgrade project:
 | perfmonm4j-dbupgrade-*.jar  | The Classes |
 | perfmonm4j-dbupgrade-*.run.jar | The Fat Jar with Classes and dependencies. |
 
-To execute you need use the run.jar version (this is a fat jar containing additional dependencies).
-
-—
-* Run the perfmon4j-dbupgrader.jar executable jar using the specified command line.
+To execute dbcreate/upgrade
+* Use the run.jar version (this is a fat jar containing additional dependencies).
+* Run the .run.jar executable jar using the specified command line.
 
 ## Example
 ```
