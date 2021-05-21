@@ -42,7 +42,7 @@ Example with extended attributes:
 ```
 <Perfmon4JConfig enabled='true'>`
   <appender name='myappender' className='org.perfmon4j.TextAppender'/>
-  <threadTrace monitorName="WebRequest.examples.servlets" maxDepth="10" minDurationtoCapture='10' randomSamplingFactor='100'>
+  <threadTrace monitorName="WebRequest.examples.servlets" maxDepth="10" minDurationToCapture='10' randomSamplingFactor='100'>
     <appender name='myappender'/>
   </threadTrace>
 </Perfmon4JConfig>
