@@ -25,3 +25,6 @@ Below is an example configuration file that will output exception counts to a Te
 	</snapShotMonitor>
 </Perfmon4JConfig>
 ```
+
+## Notes
+1. Perfmon4j can instrument any class derived from Throwable, including Throwable itself.  While this can be done it is probably not wise. It is best to instrument know exception that are used to indicate failure conditions (i.e. java.net.ConnectException or com.microsoft.sqlserver.jdbc.SQLServerException.
