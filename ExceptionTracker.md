@@ -19,8 +19,8 @@ Below is an example configuration file that will output exception counts to a Te
 			<exception displayName='NullPointerEx' className='java.lang.NullPointerException'/>
 		</exceptionTracker>
 	</boot>
-	<appender name='text-appender' className='org.perfmon4j.TextAppender' interval='100 millis'/>
-	<snapShotMonitor name='ExceptionTracker' className='org.perfmon4j.ExceptionTracker' usePriorityTimer='true'>
+	<appender name='text-appender' className='org.perfmon4j.TextAppender' interval='1 second'/>
+	<snapShotMonitor name='ExceptionTracker' className='org.perfmon4j.ExceptionTracker'>
 		<appender name='text-appender'/>
 	</snapShotMonitor>
 </Perfmon4JConfig>
