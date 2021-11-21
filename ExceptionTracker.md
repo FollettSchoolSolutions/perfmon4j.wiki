@@ -15,11 +15,16 @@ Below is an example configuration file that will output exception counts to a Te
 ```XML
 <Perfmon4JConfig enabled='true'>
 	<boot>
+                <!-- First select the Exception(s) that you want to track.  This is initialized at
+                at system startup and can't be changed without a restart -->
 		<exceptionTracker>
 			<exception displayName='NullPointerEx' className='java.lang.NullPointerException'/>
 		</exceptionTracker>
 	</boot>
 	<appender name='text-appender' className='org.perfmon4j.TextAppender' interval='1 second'/>
+
+        <!-- Second configure the Snapshot monitor to output exceptions to one or more appenders
+        If changed this will be dynamically updated during Runtime -->
 	<snapShotMonitor name='ExceptionTracker' className='org.perfmon4j.ExceptionTracker'>
 		<appender name='text-appender'/>
 	</snapShotMonitor>
