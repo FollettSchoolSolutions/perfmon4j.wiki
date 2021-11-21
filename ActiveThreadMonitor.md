@@ -23,3 +23,4 @@ Below is an example configuration file that will output information on currently
 ## Notes
 1. By providing the thread names of active, long running, threads you are provided an opportunity to perform a java thread dump to examine the running status of the thread.  See [Capturing a Java Thread Dump](https://www.baeldung.com/java-thread-dump) here for options to capture a thread dump.
 2. Currently the Perfmon4j's TextAppender, InfluxAppender, and Azure LogAnalyticsAppender support output of the activeThreadMonitor data.  The Perfmon4j SQLAppender does not.
+3. The overhead introduced to monitor active threads is minimal. However you can disable the functionality by starting your application with the following system property: -Dorg.perfmon4j.MonitorThreadTracker.DisableThreadTracking=true
