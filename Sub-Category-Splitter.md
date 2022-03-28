@@ -25,4 +25,4 @@ Below is an partial example configuration file that shows how to apply the sub c
 ## Notes
 1. If the pattern used includes multiple group definitions the last definition will be used to define the sub category.
 2. Perfmon4j automatically prepends "Interval." or "Snapshot." to each category.  This does not need to be included in the regular expression.
-3) If the regular expression can not successfully be parsed a warning will be written to the log and the regex will be ignored.
+3) If the regular expression can not be successfully parsed a warning will be written to the log and the regex will be ignored.
