@@ -20,6 +20,8 @@ Example configuration:
 | sharedKey | See this [Microsoft Page](https://docs.microsoft.com/en-us/rest/api/loganalytics/workspace%20shared%20keys/getsharedkeys) for information on how to retrieve a shared key using OAuth2 | Yes | | 
 | azureResourceID | An azure resource identifier to be associated with each log event | No |This could be an azure Identifier associated with the Virtual Machine or Container hosting the JVM 
 | groups* | Stored as a key attribute pair with associated with each data element | No | |
+| subCategorySplitter | Define a regular expression to break output into category/sub-category.  See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)  | _No_ |  |
+
 
 \* The LogAnalyticsAppender only supports a single group value. If multiple groups are specified (comma separated) only the first group is used.
 
