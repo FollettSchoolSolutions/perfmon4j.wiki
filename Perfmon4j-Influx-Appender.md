@@ -23,7 +23,7 @@ Example configuration:
 | connectTimeoutMillis | The connection timeout used on the post request | No| Default value: 2500 |
 | userName | The InfluxDb user account  | _**Yes_ |  |
 | password | The InfluxDb user account password  | _**Yes_ |  |
-| subCategorySplitter | Define a regular expression to break output into category/sub-category.  See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)  | _No_ |  |
+| subCategorySplitter | Define a regular expression to break output into category/subCategory.  See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)  | _No_ |  |
 
 \* Influx Appender only supports a single group value. If multiple groups are specified (comma separated) only the first group is used.
 
