@@ -24,6 +24,7 @@ Below is an partial example configuration file that shows how to apply the sub c
 
 ## Notes
 1. The pattern must contain at least one group definition to define the subCategory.
-2. If the pattern contains multiple group definitions the last definition will be used to define the sub category.
+2. If the pattern contains multiple group definitions the last definition (or more specifically the last non-null captured group) will be used to define the sub category.
 3. Perfmon4j automatically prepends "Interval." or "Snapshot." to each category.  This does not need to be included in the regular expression.
 4. If the regular expression can not be successfully parsed a warning will be written to the log and the regex will be ignored.
+5. You can define multiple patterns in the supplied regular expression.  For example the following pattern would match categories that start with `WebRequest.*` OR `DistrictResource.*`: `(DistrictResource\.(.*))|(WebRequest\.(.*))`
