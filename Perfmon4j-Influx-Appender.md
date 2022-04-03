@@ -1,31 +1,54 @@
 # InfluxAppender
 
 
-**Version Introduced:** 1.3.5-SNAPSHOT  
+**Version Introduced:** 1.3.5  
+**Support for InfluxDb 2 API added:** 1.6.1  
 **Class Name:** org.perfmon4j.influxdb.InfluxAppender
 
 The InfluxAppender will write data from Perfmon4j Monitors and SnapShotMonitors to an InfluxDb instance.  For information on InfluxDb click [here](https://www.influxdata.com/time-series-platform/influxdb/)
 
-Example configuration:
+Example configuration (1.x):
 ```XML
  <appender name='influxdb' className='org.perfmon4j.influxdb.InfluxAppender' interval='5 seconds'>
    <attribute name='baseURL'>http://myinfluxdb.my.org:8086</attribute>
    <attribute name='database'>perfmon4j</attribute>
 </appender>
 ```
+Example configuration (2.x API):
+```XML
+ <appender name='influxdb' className='org.perfmon4j.influxdb.InfluxAppender' interval='5 seconds'>
+   <attribute name='baseURL'>http://myinfluxdb.my.org:8086</attribute>
+   <attribute name='org'>perfmon4j.org</attribute>
+   <attribute name='bucket'>perfmon4j/one_week</attribute>
+   <attribute name='token'>OMCOsFtoN4-OtST9aL56z4MSASGq7LN55cuTFNjB8w6l1l0EOJoRvWXl-OPwBlH4N0SoD7ZqRClygaz35va3g==</attribute>
+</appender>
+```
+
 ## Common Attributes
 | Attribute  | Description | Required | Notes
 | --- | --- | --- | --- |
 | baseURL  | The url of the InfluxDb server including protocol. domain and port | Yes | Example: http://172.28.2.112:8086 |
 | groups* | Stored as a key attribute pair with associated with each data element | No | The group specified will be recorded as a key value pair along with each measurement (i.e "group=my group name") |
+| connectTimeoutMillis | The connection timeout used on the post request | No| Default value: 2500 |
+| subCategorySplitter | Define a regular expression to break output into category/subCategory.  See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)  | _No_ |  |
+
+### Legacy Attributes (InfluxDb 1.x)***
+| Attribute  | Description | Required | Notes
+| --- | --- | --- | --- |
 | database | The Influx database name | Yes | |
 | retentionPolicy| The Influx data retention policy | No | |
-| connectTimeoutMillis | The connection timeout used on the post request | No| Default value: 2500 |
 | userName | The InfluxDb user account  | _**Yes_ |  |
 | password | The InfluxDb user account password  | _**Yes_ |  |
-| subCategorySplitter | Define a regular expression to break output into category/subCategory.  See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)  | _No_ |  |
+### InfluxDb 2.x API Attributes***
+| Attribute  | Description | Required | Notes
+| --- | --- | --- | --- |
+| org | Your organization name defined in InfluxDb | Yes | |
+| bucket| A bucket name associated with your organization | Yes | |
+| token | API key with write access to the bucket  | Yes |  |
+
 
 \* Influx Appender only supports a single group value. If multiple groups are specified (comma separated) only the first group is used.
 
 \** Only required if your InfluxDb is account/password protected_
 	
+\*** Either the 1.x or 2.x API attributes must be specified.
