@@ -1,6 +1,5 @@
 # InfluxAppender
 
-
 **Version Introduced:** 1.3.5  
 **Support for InfluxDb 2 API added:** 1.6.1  
 **Class Name:** org.perfmon4j.influxdb.InfluxAppender
@@ -14,7 +13,7 @@ Example configuration (1.x):
    <attribute name='database'>perfmon4j</attribute>
 </appender>
 ```
-Example configuration (2.x API):
+Example configuration (2.x API - Perfmon4j 1.6.1 or greater):
 ```XML
  <appender name='influxdb' className='org.perfmon4j.influxdb.InfluxAppender' interval='5 seconds'>
    <attribute name='baseURL'>http://myinfluxdb.my.org:8086</attribute>
@@ -39,7 +38,7 @@ Example configuration (2.x API):
 | retentionPolicy| The Influx data retention policy | No | |
 | userName | The InfluxDb user account  | _**Yes_ |  |
 | password | The InfluxDb user account password  | _**Yes_ |  |
-### InfluxDb 2.x API Attributes***
+### InfluxDb 2.x API Attributes (Perfmon4j 1.6.1 or greater)***
 | Attribute  | Description | Required | Notes
 | --- | --- | --- | --- |
 | org | Your organization name defined in InfluxDb | Yes | |
