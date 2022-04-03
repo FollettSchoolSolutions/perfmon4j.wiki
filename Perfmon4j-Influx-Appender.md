@@ -48,6 +48,6 @@ Example configuration (2.x API - Perfmon4j 1.6.1 or greater):
 
 \* Influx Appender only supports a single group value. If multiple groups are specified (comma separated) only the first group is used.
 
-\** Only required if your InfluxDb is account/password protected_
+\** Only required if your InfluxDb 1.x is password protected.
 	
 \*** Either the 1.x or 2.x API attributes must be specified.
