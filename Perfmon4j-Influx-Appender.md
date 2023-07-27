@@ -30,7 +30,7 @@ Example configuration (2.x API - Perfmon4j 1.6.1 or greater):
 | groups* | Stored as a key attribute pair with associated with each data element | No | The group specified will be recorded as a key value pair along with each measurement (i.e "group=my group name") |
 | connectTimeoutMillis | The connection timeout used on the post request | No| Default value: 2500 |
 | subCategorySplitter | Define a regular expression to break output into category/subCategory.| _No_ |See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)|
-|tagFields| Define monitored fields that should be treated as tags instead of fields when being written to certain Time-Series data stores| No |See: [Appender Tag Fields](appenderTagFields)
+|tagFields| Define monitored fields that should be treated as tags instead of fields when being written to certain Time-Series data stores| No |See: [Appender Tag Fields](appenderTagFields) - Added in Perfmon4j 2.0.0
 
 ### Legacy Attributes (InfluxDb 1.x)***
 | Attribute  | Description | Required | Notes
