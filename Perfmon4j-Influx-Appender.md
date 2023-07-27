@@ -29,7 +29,8 @@ Example configuration (2.x API - Perfmon4j 1.6.1 or greater):
 | baseURL  | The url of the InfluxDb server including protocol. domain and port | Yes | Example: http://172.28.2.112:8086 |
 | groups* | Stored as a key attribute pair with associated with each data element | No | The group specified will be recorded as a key value pair along with each measurement (i.e "group=my group name") |
 | connectTimeoutMillis | The connection timeout used on the post request | No| Default value: 2500 |
-| subCategorySplitter | Define a regular expression to break output into category/subCategory.  See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)  | _No_ |  |
+| subCategorySplitter | Define a regular expression to break output into category/subCategory.| _No_ |See: [Sub-Category-Splitter](https://github.com/FollettSchoolSolutions/perfmon4j/wiki/Sub-Category-Splitter)|
+|tagFields| Define monitored fields that should be treated as tags instead of fields when being written to certain Time-Series data stores| No |See: [[appenderTagFields]]
 
 ### Legacy Attributes (InfluxDb 1.x)***
 | Attribute  | Description | Required | Notes
