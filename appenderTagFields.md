@@ -6,7 +6,7 @@ When storing and querying time series data, some repositories differentiate betw
 Data elements are roughly divided into two categories: Tags and Fields.
 Tags are used to group and select measurements that will be included in output, while tags are the measurements themselves.
 
-Typically when perfmon4j sends data to InfluxDB the category, subCategory, system name, and group are considered tags, and all of the other elements are considered Fields.
+Typically when perfmon4j sends data to InfluxDB the category, subCategory, system name, group, and instanceName are considered tags, and all of the other elements are considered Fields.
 
 To indicate a specific field should be treated as a Tag, rather than a field, you can use the TagFields attribute on the appender definition.
 
