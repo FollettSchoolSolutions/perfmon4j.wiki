@@ -1,7 +1,7 @@
 # MBeanSnapShotMonitor
 
 **Version Introduced:** 2.1.1  
-**Class Name:** org.perfmon4j.util.ActiveThreadMonitor
+
 
 The MBeanSnapShotMonitor can be used to monitor attributes on any JMX registered object.  These monitors can be configured at runtime and do not require any code.
 
