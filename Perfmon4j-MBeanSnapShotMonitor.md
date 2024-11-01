@@ -15,7 +15,7 @@ The JMX Object name of this mBean is: `java.lang:type=ClassLoading`
 
 
 |Attribute|Type|Description|
-|---------|---------|
+|---------|---------|------|
 |LoadedClassCount|int|Number of active classes currently loaded within the JVM|
 |TotalLoadedClassCount|long|Total number of classes loaded since the JVM was started|
 |UnloadedClassCount|long|Total number of classes unloaded since the JVM was started|
