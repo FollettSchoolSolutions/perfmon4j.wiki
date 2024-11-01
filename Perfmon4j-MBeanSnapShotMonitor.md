@@ -22,12 +22,27 @@ The JMX Object name of this mBean is: `java.lang:type=ClassLoading`
 
 To monitor this object add the following to your perfmonconfig.xml:
 ```
-<mBeanSnapshotMonitor name='JVMThreading'
-  jmxName='java.lang:type=ClassLoading'
-  counters='TotalLoadedClassCount,UnloadedClassCount'
-  gauges='LoadedClassCount'>
-  <!-- Add one or more appenders for output of the measurements -->
-</mBeanSnapShotMonitor> 
+<Perfmon4JConfig enabled='true'>
+	<appender name='text-appender' className='org.perfmon4j.TextAppender' interval='1 minute'/>
+
+	<mBeanSnapshotMonitor name='JVMThreading'
+		jmxName='java.lang:type=ClassLoading'
+		counters='TotalLoadedClassCount,UnloadedClassCount'
+		gauges='LoadedClassCount'>
+		<appender name='text-appender'/>
+	</mBeanSnapshotMonitor> 
+	
+</Perfmon4JConfig>
+```
+Below is example output that was written to stdout:
+```
+********************************************************************************
+JVMThreading
+14:36:00:000 -> 14:37:00:000
+ UnloadedClassCount....... 0
+ TotalLoadedClassCount.... 0
+ LoadedClassCount......... 19104
+********************************************************************************
 ```
 
 
