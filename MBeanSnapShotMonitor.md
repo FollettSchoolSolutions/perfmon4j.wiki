@@ -4,7 +4,8 @@
 
 The MBeanSnapShotMonitor can be used to monitor attributes on any JMX registered object.  These monitors can be configured at runtime and do not require any code.
 
-## Syntax  
+## Syntax 
+ 
 Examples of mBeanSnapShotMonitor definitions in a perfmonconfig.xml file:
 ```
 <mBeanSnapshotMonitor name='JVMThreading'
