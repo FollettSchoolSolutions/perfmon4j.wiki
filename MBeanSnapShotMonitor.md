@@ -23,7 +23,13 @@ Required - Specify a unique name for each monitor. This name will be used to ide
 #### jmxName
 Required - Specify the full (or partial) JMX ObjectName used to identify the MBean.  When a partial object name is specified the instanceKey must be provided.
 #### instanceKey
-Required - When specifying a partial ObjectName the instanceKey indicates the property key used to identify each instance.  When this is used all other property keys *must* be defined in the jmxName. 
+Required - When specifying a partial ObjectName the instanceKey indicates the property key used to identify each instance.  When this is used all other property keys *must* be defined in the jmxName.
+###gauges
+Optional - A comma separated list with attributes associated with the mBean to be collected.  Gauges represent simple 'one time' values.  For example: current temperature.  Gauges can be any numeric, string or object type.
+###counters
+Optional - A comma separated list of mBean attributes to be collected and treated as an ever-increasing value.  For example: total number of thread created since the JVM was started.  Perfmon4j will display these measurements as a delta (current value - previous value).  Although counters can be any numeric value they are typically defined as `long` values in mBeans.
+###ratios
+
 
 
 
