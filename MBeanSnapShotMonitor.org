@@ -5,8 +5,15 @@
 The MBeanSnapShotMonitor can be used to monitor attributes on any JMX registered object.  These monitors can be configured at runtime and do not require any code.
 
 ## Syntax  
-Example of an mBeanSnapShotMonitor definition in a perfmonconfig.xml file:
+Examples of mBeanSnapShotMonitor definitions in a perfmonconfig.xml file:
 ```
+<mBeanSnapshotMonitor name='JVMThreading'
+  jmxName='java.lang:type=ClassLoading'
+  counters='TotalLoadedClassCount,UnloadedClassCount'
+  gauges='LoadedClassCount'>
+  <appender name='text-appender'/>
+</mBeanSnapshotMonitor> 
+
 <mBeanSnapshotMonitor name='MemoryPool'
   jmxName='java.lang:type=MemoryPool'
   instanceKey='name'
