@@ -2,8 +2,32 @@
 
 **Version Introduced:** 2.1.1  
 
-
 The MBeanSnapShotMonitor can be used to monitor attributes on any JMX registered object.  These monitors can be configured at runtime and do not require any code.
+
+## Syntax  
+Example of an mBeanSnapShotMonitor definition in a perfmonconfig.xml file:
+```
+<mBeanSnapshotMonitor name='MemoryPool'
+  jmxName='java.lang:type=MemoryPool'
+  instanceKey='name'
+  gauges='Usage.max,Usage.committed,Usage.used,Type'
+  ratios='percentInUse=Usage.used/Usage.max'>
+    <appender name='text-appender'/>
+</mBeanSnapshotMonitor> 
+
+```
+### Attributes
+
+#### name 
+Required - Specify a unique name for each monitor. This name will be used to identify the measurements when they are collected and written to an appender.
+#### jmxName
+Required - Specify the full (or partial) JMX ObjectName used to identify the MBean.  When a partial object name is specified the instanceKey must be provided.
+#### instanceKey
+Required - When specifying a partial ObjectName the instanceKey indicates the property key used to identify each instance.  When this is used all other property keys *must* be defined in the jmxName. 
+
+
+
+
 
 ## Examples
 
