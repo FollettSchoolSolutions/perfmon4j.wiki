@@ -5,7 +5,13 @@
 
 The MBeanSnapShotMonitor can be used to monitor attributes on any JMX registered object.  These monitors can be configured at runtime and do not require any code.
 
-## Examples of monitors
+- [Examples](##Examples)
+  - [Configure monitoring on a single JMX Object](### Configure monitoring on a single JMX Object)
+
+[[_TOC_]]
+
+
+## Examples
 
 ### Configure monitoring on a single JMX Object
 
