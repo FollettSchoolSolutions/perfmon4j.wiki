@@ -44,6 +44,63 @@ JVMThreading
  LoadedClassCount......... 19104
 ********************************************************************************
 ```
+### Configure monitoring on a Multiple Associated JMX Object
+
+The following example demonstrates how to monitor instances of the MemoryPoolMXBean provided by the JVM. Details regarding the MBean interface for this object can be found [here.](https://docs.oracle.com/javase/8/docs/api/java/lang/management/MemoryPoolMXBean.html)
+
+There are many examples where there are multiple instances of JMXObjects from associated with a single class.  One common example is the `java.lang.management.MemoryPoolMXBean`.  Examples of object names associated with these instances are:
+- `java.lang:name=G1 Eden Space,type=MemoryPool`
+- `java.lang:name=G1 Old Gen,type=MemoryPool`
+- `java.lang:name=G1 Survivor Space,type=MemoryPool`
+
+MBean names in java are defined by a domain and a key property list.  In the example above the domain is: `java.lang` and the key property list contains two keys/properties.  The first key/property is shared by all instances: `type=MemoryPool`.  The property for the second key `name` is unique for each instance (i.e. `name=G1 Eden Space`).
+
+While you can individually specify each of these instances independently, using the method described above.  You can specify multiple instances by separating the common part of the instance (domain + common key/property values) and defining the variable property (name) as the 'instanceKey'.
+
+The following configuration will capture data from each instance of `java.lang:type=MemoryPool` instance:
+```
+<Perfmon4JConfig enabled='true'>
+
+	<appender name='text-appender' className='org.perfmon4j.TextAppender' interval='1 minute'/>
+
+	<mBeanSnapshotMonitor name='MemoryPool'
+		jmxName='java.lang:type=MemoryPool'
+		instanceKey='name'
+		gauges='Usage.max,Usage.committed,Usage.used,Type'
+		ratios='percentInUse=Usage.used/Usage.max'>
+		<appender name='text-appender'/>
+	</mBeanSnapshotMonitor> 
+	
+</Perfmon4JConfig>
+``` 
+
+
+
+Below is example output that was written to stdout:
+```
+********************************************************************************
+MemoryPool
+14:23:00:001 -> 14:24:00:006
+ instanceName............. G1 Old Gen
+ percentInUse............. 0.122
+ Type..................... HEAP
+ Usage.max................ 536870912
+ Usage.used............... 65359104
+ Usage.committed.......... 88080384
+********************************************************************************
+...
+
+********************************************************************************
+MemoryPool
+14:23:00:001 -> 14:24:00:006
+ instanceName............. G1 Survivor Space
+ percentInUse............. 0.000
+ Type..................... HEAP
+ Usage.max................ -1
+ Usage.used............... 1048576
+ Usage.committed.......... 1048576
+********************************************************************************
+```
 
 
 
