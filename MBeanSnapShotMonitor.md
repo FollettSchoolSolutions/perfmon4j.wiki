@@ -33,7 +33,7 @@ Required - Specify a unique name for each monitor. This name will be used to ide
 Required - Specify the full (or partial) JMX ObjectName used to identify the MBean.  When a partial object name is specified the instanceKey must be provided.
 
 #### instanceKey
-Optional - Required when specifying a partial ObjectName the instanceKey indicates the property key used to identify each instance.  When this is used all other property keys *must* be defined in the jmxName.
+Optional - Required when specifying a partial ObjectName. The instanceKey indicates the property key used to identify each instance.  When this is used all other property keys *must* be defined in the jmxName.
 
 #### gauges
 Optional - A comma separated list with attributes associated with the mBean to be collected.  Gauges represent simple 'one time' values.  For example: current temperature.  Gauges can be any numeric, string or object type.
