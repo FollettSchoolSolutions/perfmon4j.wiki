@@ -35,6 +35,10 @@ Required - Specify the full (or partial) JMX ObjectName used to identify the MBe
 #### instanceKey
 Optional - Required when specifying a partial ObjectName. The instanceKey indicates the property key used to identify each instance.  When this is used all other property keys *must* be defined in the jmxName.
 
+#### instanceValueFilter
+Optional - Used along with instanceKey value to filter MBeans based on the ObjectName.  For example, if you had the following MBeans: (`java.lang:name=G1 Eden Space,type=MemoryPool`, `java.lang:name=G1 Old Gen,type=MemoryPool`, `java.lang:name=G1 Survivor Space,type=MemoryPool`) and only want to monitor the OldGen and Eden memory spaces you could provide the following regular expression: 
+`instanceValueFilter='G1 Eden Space|G1 Old Gen'`
+
 #### gauges
 Optional - A comma separated list with attributes associated with the mBean to be collected.  Gauges represent simple 'one time' values.  For example: current temperature.  Gauges can be any numeric, string or object type.
 
