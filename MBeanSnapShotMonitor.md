@@ -39,6 +39,12 @@ Optional - Required when specifying a partial ObjectName. The instanceKey indica
 Optional - Used along with instanceKey value to filter MBeans based on the ObjectName.  For example, if you had the following MBeans: (`java.lang:name=G1 Eden Space,type=MemoryPool`, `java.lang:name=G1 Old Gen,type=MemoryPool`, `java.lang:name=G1 Survivor Space,type=MemoryPool`) and only want to monitor the OldGen and Eden memory spaces you could provide the following regular expression: 
 `instanceValueFilter='G1 Eden Space|G1 Old Gen'`
 
+#### attributeValueFilter
+Optional - Used along with instanceKey value to filter MBeans based on the value of a specified MBean attribute.  For example, the `java.lang:name=*,type=MemoryPool` MBeans have an attribute named `type`. The value of type is either `HEAP` or `NON_HEAP`. If you only want to monitor the HEAP instances you could include the following:
+`attributeValueFilter='type=HEAP'`
+
+> The format of this attributeValueFilter is `<MBean Attribute Name>=<Regular expression used to match attribute value>` 
+
 #### gauges
 Optional - A comma separated list with attributes associated with the mBean to be collected.  Gauges represent simple 'one time' values.  For example: current temperature.  Gauges can be any numeric, string or object type.
 
