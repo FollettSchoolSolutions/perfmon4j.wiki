@@ -115,6 +115,7 @@ The following configuration will capture data from each instance of `java.lang:t
 	<mBeanSnapshotMonitor name='MemoryPool'
 		jmxName='java.lang:type=MemoryPool'
 		instanceKey='name'
+                attributeValueFilter='type=HEAP'
 		gauges='Usage.max,Usage.committed,Usage.used,Type'
 		ratios='percentInUse=Usage.used/Usage.max'>
 		<appender name='text-appender'/>
