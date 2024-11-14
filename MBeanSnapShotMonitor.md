@@ -24,6 +24,8 @@ Examples of mBeanSnapShotMonitor definitions in a perfmonconfig.xml file:
 </mBeanSnapshotMonitor> 
 
 ```
+> More examples can be found [here](https://gist.github.com/ddeuchert/9c2adbfe4f64f5d5afa30c8b1b4dda96)
+
 ### Attributes
 
 #### name 
